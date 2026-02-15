@@ -38,11 +38,26 @@ Penpot supports importing tokens as either:
 
 ### Multi-file ZIP structure
 
+File names must match the `$type` of the tokens they contain.
+
 ```
 tokens/
-├── colors.json
+├── color.json
 ├── spacing.json
+├── sizing.json
+├── borderRadius.json
+├── strokeWidth.json
+├── opacity.json
+├── rotation.json
+├── number.json
+├── fontFamily.json
+├── fontSize.json
+├── fontWeight.json
+├── letterSpacing.json
+├── textCase.json
+├── textDecoration.json
 ├── typography.json
+├── shadow.json
 ├── $themes.json
 └── $metadata.json
 ```
@@ -137,17 +152,26 @@ Multiple shadows use an array of shadow objects.
 
 Organize tokens into separate sets by utility category:
 
-| Set name              | Content                              |
-| --------------------- | ------------------------------------ |
-| `tailwind/colors`     | Full color palette (242 tokens)      |
-| `tailwind/spacing`    | Spacing scale                        |
-| `tailwind/sizing`     | Width and height values              |
-| `tailwind/radius`     | Border radius values                 |
-| `tailwind/borders`    | Border/stroke width values           |
-| `tailwind/opacity`    | Opacity values                       |
-| `tailwind/typography` | Font families, sizes, weights, letter spacing, line heights, text transforms, text decorations |
-| `tailwind/shadows`    | Box shadow definitions               |
-| `tailwind/rotation`   | Rotation values                      |
+Set names match the `$type` of their tokens, which also matches the file name in the ZIP structure.
+
+| Set name          | `$type`         | Content                                  |
+| ----------------- | --------------- | ---------------------------------------- |
+| `color`           | `color`         | Full color palette (242 tokens)          |
+| `spacing`         | `spacing`       | Spacing scale (gap, padding, margin)     |
+| `sizing`          | `sizing`        | Width and height values                  |
+| `borderRadius`    | `borderRadius`  | Border radius values                     |
+| `strokeWidth`     | `strokeWidth`   | Border/stroke width values               |
+| `opacity`         | `opacity`       | Opacity values                           |
+| `rotation`        | `rotation`      | Rotation values                          |
+| `number`          | `number`        | Unitless numbers (line height, etc.)     |
+| `fontFamily`      | `fontFamily`    | Font family stacks                       |
+| `fontSize`        | `fontSize`      | Font size values                         |
+| `fontWeight`      | `fontWeight`    | Font weight values                       |
+| `letterSpacing`   | `letterSpacing` | Letter spacing values                    |
+| `textCase`        | `textCase`      | Text transform values                    |
+| `textDecoration`  | `textDecoration`| Text decoration values                   |
+| `typography`      | `typography`    | Composite typography tokens              |
+| `shadow`          | `shadow`        | Box shadow definitions                   |
 
 ## Metadata
 
