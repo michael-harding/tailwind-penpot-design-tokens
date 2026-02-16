@@ -33,6 +33,31 @@ Penpot is a great open-source design tool, but there's no built-in way to use Ta
 | `text-decorations.json` | textDecoration | Text decoration values |
 | `typographies.json` | typography | Composite font-size + line-height pairings |
 
+## Semantic Themes
+
+In addition to the raw Tailwind tokens, this repo includes basic **Light** and **Dark** semantic themes. These map human-readable role names to Tailwind color references, so you design with intent (e.g. "primary", "destructive") rather than raw palette values.
+
+| Token | Purpose |
+|-------|---------|
+| `background` / `foreground` | Page-level background and text |
+| `muted` / `muted-foreground` | Subdued surfaces and text |
+| `card` / `card-foreground` | Card backgrounds and text |
+| `popover` / `popover-foreground` | Popover/dropdown backgrounds and text |
+| `primary` / `primary-foreground` | Primary actions (buttons, links) |
+| `secondary` / `secondary-foreground` | Secondary actions |
+| `accent` / `accent-foreground` | Accent highlights |
+| `destructive` / `destructive-foreground` | Destructive/danger actions |
+| `success` / `success-foreground` | Success states |
+| `warning` / `warning-foreground` | Warning states |
+| `info` / `info-foreground` | Informational states |
+| `border` | Default border color |
+| `input` | Input field borders |
+| `ring` | Focus ring color |
+| `font-face` | Default font family (references `font-families.sans`) |
+| `radius` | Default border radius (references `radii.md`) |
+
+Theme definitions live in `$themes.json`. Each theme enables the `Tailwind` base set plus either `Light` or `Dark`. When imported into Penpot, you can switch between themes and all semantic tokens update automatically.
+
 ## Usage
 
 ### Import into Penpot
@@ -43,15 +68,11 @@ Build the merged token file:
 npm run build
 ```
 
-This produces `dist/tokens.json` — a single token set called "Tailwind" with all token types grouped inside it. Import this file using Penpot's design tokens plugin.
+This produces both:
+- `dist/tokens.json` — a merged file with three token sets (`Tailwind`, `Light`, `Dark`) plus theme definitions. Import this using Penpot's design tokens plugin.
+- `dist/tokens.zip` — individual token files for import as separate sets.
 
-Alternatively, build a zip of the individual files:
-
-```sh
-npm run build:zip
-```
-
-This produces `dist/tokens.zip` with each token type as a separate set.
+You can also run the steps individually with `npm run build:json` or `npm run build:zip`.
 
 ### AI Reverse Lookup
 
