@@ -1,5 +1,5 @@
 {
   "underline": { "$type": "textDecoration", "$value": "underline" },
-  "line-through": { "$type": "textDecoration", "$value": "line-through" },
+  "line-through": { "$type": "textDecoration", "$value": "strike-through" },
   "no-underline": { "$type": "textDecoration", "$value": "none" }
 }
