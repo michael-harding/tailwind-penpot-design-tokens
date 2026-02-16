@@ -1,0 +1,21 @@
+{
+  "background": { "$type": "color", "$value": "{colors.white}" },
+  "foreground": { "$type": "color", "$value": "{colors.gray.950}" },
+  "muted": { "$type": "color", "$value": "{colors.gray.100}" },
+  "muted-foreground": { "$type": "color", "$value": "{colors.gray.500}" },
+  "border": { "$type": "color", "$value": "{colors.gray.200}" },
+  "input": { "$type": "color", "$value": "{colors.gray.200}" },
+  "ring": { "$type": "color", "$value": "{colors.gray.950}" },
+  "primary": { "$type": "color", "$value": "{colors.gray.900}" },
+  "primary-foreground": { "$type": "color", "$value": "{colors.gray.50}" },
+  "secondary": { "$type": "color", "$value": "{colors.gray.100}" },
+  "secondary-foreground": { "$type": "color", "$value": "{colors.gray.900}" },
+  "accent": { "$type": "color", "$value": "{colors.gray.100}" },
+  "accent-foreground": { "$type": "color", "$value": "{colors.gray.900}" },
+  "destructive": { "$type": "color", "$value": "{colors.red.500}" },
+  "destructive-foreground": { "$type": "color", "$value": "{colors.gray.50}" },
+  "card": { "$type": "color", "$value": "{colors.white}" },
+  "card-foreground": { "$type": "color", "$value": "{colors.gray.950}" },
+  "popover": { "$type": "color", "$value": "{colors.white}" },
+  "popover-foreground": { "$type": "color", "$value": "{colors.gray.950}" }
+}

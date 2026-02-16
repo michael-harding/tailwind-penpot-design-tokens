@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "light",
+    "name": "Light",
+    "selectedTokenSets": {
+      "Tailwind": "enabled",
+      "Light": "enabled"
+    }
+  },
+  {
+    "id": "dark",
+    "name": "Dark",
+    "selectedTokenSets": {
+      "Tailwind": "enabled",
+      "Dark": "enabled"
+    }
+  }
+]
