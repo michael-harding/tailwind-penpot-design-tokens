@@ -2,7 +2,8 @@
   "scripts": {
     "build": "npm run build:json && npm run build:zip",
     "build:json": "node build.js",
-    "build:zip": "mkdir -p dist && zip -j dist/tokens.zip *.json -x package.json package-lock.json"
+    "build:zip": "mkdir -p dist && zip -j dist/tokens.zip *.json -x package.json package-lock.json",
+    "init:overrides": "mkdir -p overrides && cp \"\\$themes.json\" light.json dark.json overrides/"
   },
   "dependencies": {
     "culori": "^4.0.2"

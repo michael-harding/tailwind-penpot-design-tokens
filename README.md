@@ -87,6 +87,28 @@ AI agents can read the individual JSON files directly to map design values back 
 
 Given a font size of `16` from a Penpot design, an agent can look up `font-sizes.json` to find the key `base`, which corresponds to the Tailwind class `text-base`.
 
+## Overrides
+
+You can customize the themes without modifying the base files. The build script looks for an `overrides/` directory and merges any matching files on top of the defaults.
+
+Scaffold the overrides directory:
+
+```sh
+npm run init:overrides
+```
+
+This copies `$themes.json`, `light.json`, and `dark.json` into `overrides/`. Edit those files to customize your themes — you only need to keep the tokens you want to change. For token files (objects), overrides are shallow-merged with the base. For `$themes.json` (array), the override replaces the base entirely.
+
+For example, to change just the accent color in light mode, `overrides/light.json` could contain:
+
+```json
+{
+  "accent": { "$type": "color", "$value": "{colors.purple.600}" }
+}
+```
+
+The `overrides/` directory is gitignored so your customizations stay local.
+
 ## Values
 
 All rem values are converted to px (1rem = 16px) for direct use in Penpot. Keyword values (`auto`, `min-content`, etc.) are omitted since they don't map to numeric design tokens. Percentage-based values (fractional widths) are also omitted.
