@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "build": "node build.js",
+    "build": "node build.js && npm run build:zip",
     "build:json": "node build.js",
     "build:zip": "mkdir -p dist && zip -j dist/tokens.zip *.json -x package.json package-lock.json"
   },
