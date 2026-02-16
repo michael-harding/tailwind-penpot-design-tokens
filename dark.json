@@ -17,5 +17,13 @@
   "card": { "$type": "color", "$value": "{colors.gray.950}" },
   "card-foreground": { "$type": "color", "$value": "{colors.gray.50}" },
   "popover": { "$type": "color", "$value": "{colors.gray.950}" },
-  "popover-foreground": { "$type": "color", "$value": "{colors.gray.50}" }
+  "popover-foreground": { "$type": "color", "$value": "{colors.gray.50}" },
+  "success": { "$type": "color", "$value": "{colors.green.500}" },
+  "success-foreground": { "$type": "color", "$value": "{colors.green.950}" },
+  "warning": { "$type": "color", "$value": "{colors.amber.400}" },
+  "warning-foreground": { "$type": "color", "$value": "{colors.amber.950}" },
+  "info": { "$type": "color", "$value": "{colors.blue.400}" },
+  "info-foreground": { "$type": "color", "$value": "{colors.blue.950}" },
+  "font-face": { "$type": "fontFamily", "$value": "{font-families.sans}" },
+  "radius": { "$type": "borderRadius", "$value": "{radii.md}" }
 }
