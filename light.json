@@ -25,5 +25,11 @@
   "info": { "$type": "color", "$value": "{colors.blue.500}" },
   "info-foreground": { "$type": "color", "$value": "{colors.white}" },
   "font-face": { "$type": "fontFamily", "$value": "{font-families.sans}" },
-  "radius": { "$type": "borderRadius", "$value": "{radii.md}" }
+  "radius": { "$type": "borderRadius", "$value": "{radii.md}" },
+  "H1": { "$type": "typography", "$value": { "fontFamily": "{font-families.sans}", "fontWeight": "{font-weights.bold}", "fontSize": "{font-sizes.4xl}", "lineHeight": "{numbers.line-height.tight}" } },
+  "H2": { "$type": "typography", "$value": { "fontFamily": "{font-families.sans}", "fontWeight": "{font-weights.semibold}", "fontSize": "{font-sizes.3xl}", "lineHeight": "{numbers.line-height.tight}" } },
+  "H3": { "$type": "typography", "$value": { "fontFamily": "{font-families.sans}", "fontWeight": "{font-weights.semibold}", "fontSize": "{font-sizes.2xl}", "lineHeight": "{numbers.line-height.snug}" } },
+  "H4": { "$type": "typography", "$value": { "fontFamily": "{font-families.sans}", "fontWeight": "{font-weights.semibold}", "fontSize": "{font-sizes.xl}", "lineHeight": "{numbers.line-height.snug}" } },
+  "H5": { "$type": "typography", "$value": { "fontFamily": "{font-families.sans}", "fontWeight": "{font-weights.semibold}", "fontSize": "{font-sizes.lg}", "lineHeight": "{numbers.line-height.normal}" } },
+  "H6": { "$type": "typography", "$value": { "fontFamily": "{font-families.sans}", "fontWeight": "{font-weights.semibold}", "fontSize": "{font-sizes.base}", "lineHeight": "{numbers.line-height.normal}" } }
 }
