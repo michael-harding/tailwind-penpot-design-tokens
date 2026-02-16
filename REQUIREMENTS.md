@@ -38,26 +38,26 @@ Penpot supports importing tokens as either:
 
 ### Multi-file ZIP structure
 
-File names must match the `$type` of the tokens they contain.
+File names must **not** collide with `$type` values (e.g., don't name a file `color.json` when `color` is a `$type`). Penpot uses the file name as the set name, and a set name that matches a `$type` value can cause the parser to misinterpret the set as a single token. Use plural or prefixed names to avoid this.
 
 ```
 tokens/
-├── color.json
+├── colors.json
 ├── spacing.json
 ├── sizing.json
-├── borderRadius.json
-├── strokeWidth.json
-├── opacity.json
-├── rotation.json
-├── number.json
-├── fontFamily.json
-├── fontSize.json
-├── fontWeight.json
-├── letterSpacing.json
-├── textCase.json
-├── textDecoration.json
-├── typography.json
-├── shadow.json
+├── radii.json
+├── borders.json
+├── opacities.json
+├── rotations.json
+├── numbers.json
+├── font-families.json
+├── font-sizes.json
+├── font-weights.json
+├── letter-spacings.json
+├── text-cases.json
+├── text-decorations.json
+├── typographies.json
+├── shadows.json
 ├── $themes.json
 └── $metadata.json
 ```
@@ -67,6 +67,7 @@ tokens/
 - Token names must correspond to Tailwind class names
 - Use nested groups where the group name is the utility category and the key is the scale value (e.g., group `red`, key `500` maps to class `red-500`)
 - Standalone tokens (e.g., `black`, `white`, `auto`) sit at the top level of their set
+- `$type` must be set on each **individual token**, not on groups. Penpot does not support W3C DTCG group-level `$type` inheritance and will misinterpret a group with `$type` as a single token with a missing `$value`
 
 ## Penpot Token Types
 
@@ -152,26 +153,26 @@ Multiple shadows use an array of shadow objects.
 
 Organize tokens into separate sets by utility category:
 
-Set names match the `$type` of their tokens, which also matches the file name in the ZIP structure.
+Set names (and file names) must **not** match any `$type` value to avoid Penpot parser conflicts.
 
-| Set name          | `$type`         | Content                                  |
-| ----------------- | --------------- | ---------------------------------------- |
-| `color`           | `color`         | Full color palette (242 tokens)          |
-| `spacing`         | `spacing`       | Spacing scale (gap, padding, margin)     |
-| `sizing`          | `sizing`        | Width and height values                  |
-| `borderRadius`    | `borderRadius`  | Border radius values                     |
-| `strokeWidth`     | `strokeWidth`   | Border/stroke width values               |
-| `opacity`         | `opacity`       | Opacity values                           |
-| `rotation`        | `rotation`      | Rotation values                          |
-| `number`          | `number`        | Unitless numbers (line height, etc.)     |
-| `fontFamily`      | `fontFamily`    | Font family stacks                       |
-| `fontSize`        | `fontSize`      | Font size values                         |
-| `fontWeight`      | `fontWeight`    | Font weight values                       |
-| `letterSpacing`   | `letterSpacing` | Letter spacing values                    |
-| `textCase`        | `textCase`      | Text transform values                    |
-| `textDecoration`  | `textDecoration`| Text decoration values                   |
-| `typography`      | `typography`    | Composite typography tokens              |
-| `shadow`          | `shadow`        | Box shadow definitions                   |
+| Set name (file name)  | `$type`         | Content                                  |
+| --------------------- | --------------- | ---------------------------------------- |
+| `colors`              | `color`         | Full color palette (242 tokens)          |
+| `spacing`             | `spacing`       | Spacing scale (gap, padding, margin)     |
+| `sizing`              | `sizing`        | Width and height values                  |
+| `radii`               | `borderRadius`  | Border radius values                     |
+| `borders`             | `strokeWidth`   | Border/stroke width values               |
+| `opacities`           | `opacity`       | Opacity values                           |
+| `rotations`           | `rotation`      | Rotation values                          |
+| `numbers`             | `number`        | Unitless numbers (line height, etc.)     |
+| `font-families`       | `fontFamily`    | Font family stacks                       |
+| `font-sizes`          | `fontSize`      | Font size values                         |
+| `font-weights`        | `fontWeight`    | Font weight values                       |
+| `letter-spacings`     | `letterSpacing` | Letter spacing values                    |
+| `text-cases`          | `textCase`      | Text transform values                    |
+| `text-decorations`    | `textDecoration`| Text decoration values                   |
+| `typographies`        | `typography`    | Composite typography tokens              |
+| `shadows`             | `shadow`        | Box shadow definitions                   |
 
 ## Metadata
 

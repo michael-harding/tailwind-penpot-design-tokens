@@ -1,0 +1,6 @@
+{
+  "aspect-ratio": {
+    "square": { "$type": "number", "$value": 1, "$description": "1 / 1" },
+    "video": { "$type": "number", "$value": 1.7778, "$description": "16 / 9" }
+  }
+}
