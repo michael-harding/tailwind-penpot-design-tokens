@@ -1,0 +1,75 @@
+# Tailwind CSS Design Tokens for Penpot
+
+Tailwind CSS v4 design tokens in [W3C Design Tokens Community Group (DTCG)](https://design-tokens.github.io/community-group/format/) format, packaged for import into [Penpot](https://penpot.app/).
+
+I recommend you also check out Helionox's Tailwind token project; it uses a two layer system that offers advantages for theming: [helionox-org/penpot-tailwind-token-system](https://github.com/helionox-org/penpot-tailwind-token-system)
+
+## Why
+
+Penpot is a great open-source design tool, but there's no built-in way to use Tailwind's design system within it. This repo bridges that gap with two goals:
+
+1. **Design with Tailwind tokens in Penpot.** Import the full Tailwind v4 token set — colors, spacing, typography, shadows, and more — so designers work with the same values developers use. No more eyeballing hex codes or guessing spacing values.
+
+2. **Enable AI-assisted design-to-code.** When an AI agent inspects a Penpot design, it can reverse-lookup token values (e.g. a `16px` font size maps to `text-base`, `#3b82f6` maps to `blue-500`) to generate markup with the correct Tailwind classes. The structured token files make this lookup straightforward.
+
+## Token Files
+
+| File | Token Type | Description |
+|------|-----------|-------------|
+| `colors.json` | color | Full Tailwind color palette (slate, red, blue, etc.) |
+| `spacing.json` | spacing | Spacing scale (0–96), rem converted to px |
+| `sizing.json` | sizing | Width/height scale + container sizes |
+| `borders.json` | borderWidth | Border widths (0, 1, 2, 4, 8px) |
+| `radii.json` | borderRadius | Border radii (none through full) |
+| `opacities.json` | opacity | Opacity values (0–100) |
+| `rotations.json` | rotation | Rotation angles (0–180deg) |
+| `shadows.json` | shadow | Box shadows (2xs through 2xl) |
+| `font-families.json` | fontFamily | Sans, serif, and mono font stacks |
+| `font-sizes.json` | fontSize | Font sizes (xs through 9xl), rem converted to px |
+| `font-weights.json` | fontWeight | Font weights (100–900) |
+| `letter-spacings.json` | letterSpacing | Letter spacing (tighter through widest) |
+| `numbers.json` | number | Aspect ratios and line heights |
+| `text-cases.json` | textCase | Text transform values |
+| `text-decorations.json` | textDecoration | Text decoration values |
+| `typographies.json` | typography | Composite font-size + line-height pairings |
+
+## Usage
+
+### Import into Penpot
+
+Build the merged token file:
+
+```sh
+npm run build
+```
+
+This produces `dist/tokens.json` — a single token set called "Tailwind" with all token types grouped inside it. Import this file using Penpot's design tokens plugin.
+
+Alternatively, build a zip of the individual files:
+
+```sh
+npm run build:zip
+```
+
+This produces `dist/tokens.zip` with each token type as a separate set.
+
+### AI Reverse Lookup
+
+AI agents can read the individual JSON files directly to map design values back to Tailwind classes. Each file is self-contained and uses a flat, predictable structure:
+
+```json
+{
+  "base": { "$type": "fontSize", "$value": 16 },
+  "lg": { "$type": "fontSize", "$value": 18 }
+}
+```
+
+Given a font size of `16` from a Penpot design, an agent can look up `font-sizes.json` to find the key `base`, which corresponds to the Tailwind class `text-base`.
+
+## Values
+
+All rem values are converted to px (1rem = 16px) for direct use in Penpot. Keyword values (`auto`, `min-content`, etc.) are omitted since they don't map to numeric design tokens. Percentage-based values (fractional widths) are also omitted.
+
+## Source
+
+Token values are sourced from the [Tailwind CSS v4 documentation](https://tailwindcss.com/docs).

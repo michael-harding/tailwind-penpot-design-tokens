@@ -3,7 +3,7 @@ const path = require("path");
 
 const dir = __dirname;
 const exclude = new Set(["package.json", "package-lock.json"]);
-const setName = "Tailwind Default";
+const setName = "Tailwind";
 
 const tokens = {};
 
