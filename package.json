@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "build:zip": "mkdir -p dist && zip -j dist/tokens.zip *.json -x package.json package-lock.json"
+  },
   "dependencies": {
     "culori": "^4.0.2"
   }
