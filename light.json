@@ -21,7 +21,7 @@
   "success": { "$type": "color", "$value": "{colors.green.600}" },
   "success-foreground": { "$type": "color", "$value": "{colors.white}" },
   "warning": { "$type": "color", "$value": "{colors.amber.500}" },
-  "warning-foreground": { "$type": "color", "$value": "{colors.amber.950}" },
+  "warning-foreground": { "$type": "color", "$value": "{colors.white}" },
   "info": { "$type": "color", "$value": "{colors.blue.500}" },
   "info-foreground": { "$type": "color", "$value": "{colors.white}" },
   "font-face": { "$type": "fontFamily", "$value": "{font-families.sans}" },
