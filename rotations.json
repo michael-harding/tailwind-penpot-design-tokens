@@ -1,0 +1,11 @@
+{
+  "0": { "$type": "rotation", "$value": 0 },
+  "1": { "$type": "rotation", "$value": 1 },
+  "2": { "$type": "rotation", "$value": 2 },
+  "3": { "$type": "rotation", "$value": 3 },
+  "6": { "$type": "rotation", "$value": 6 },
+  "12": { "$type": "rotation", "$value": 12 },
+  "45": { "$type": "rotation", "$value": 45 },
+  "90": { "$type": "rotation", "$value": 90 },
+  "180": { "$type": "rotation", "$value": 180 }
+}

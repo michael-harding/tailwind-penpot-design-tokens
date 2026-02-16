@@ -1,0 +1,12 @@
+{
+  "none": { "$type": "borderRadius", "$value": 0 },
+  "xs": { "$type": "borderRadius", "$value": 2 },
+  "sm": { "$type": "borderRadius", "$value": 4 },
+  "md": { "$type": "borderRadius", "$value": 6 },
+  "lg": { "$type": "borderRadius", "$value": 8 },
+  "xl": { "$type": "borderRadius", "$value": 12 },
+  "2xl": { "$type": "borderRadius", "$value": 16 },
+  "3xl": { "$type": "borderRadius", "$value": 24 },
+  "4xl": { "$type": "borderRadius", "$value": 32 },
+  "full": { "$type": "borderRadius", "$value": 9999 }
+}

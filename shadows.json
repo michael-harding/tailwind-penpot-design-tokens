@@ -1,0 +1,130 @@
+{
+  "2xs": {
+    "$type": "shadow",
+    "$value": {
+      "color": "#0000000d",
+      "offsetX": 0,
+      "offsetY": 1,
+      "blur": 0,
+      "spread": 0,
+      "type": "dropShadow"
+    }
+  },
+  "xs": {
+    "$type": "shadow",
+    "$value": {
+      "color": "#0000000d",
+      "offsetX": 0,
+      "offsetY": 1,
+      "blur": 2,
+      "spread": 0,
+      "type": "dropShadow"
+    }
+  },
+  "sm": {
+    "$type": "shadow",
+    "$value": [
+      {
+        "color": "#0000001a",
+        "offsetX": 0,
+        "offsetY": 1,
+        "blur": 3,
+        "spread": 0,
+        "type": "dropShadow"
+      },
+      {
+        "color": "#0000001a",
+        "offsetX": 0,
+        "offsetY": 1,
+        "blur": 2,
+        "spread": -1,
+        "type": "dropShadow"
+      }
+    ]
+  },
+  "md": {
+    "$type": "shadow",
+    "$value": [
+      {
+        "color": "#0000001a",
+        "offsetX": 0,
+        "offsetY": 4,
+        "blur": 6,
+        "spread": -1,
+        "type": "dropShadow"
+      },
+      {
+        "color": "#0000001a",
+        "offsetX": 0,
+        "offsetY": 2,
+        "blur": 4,
+        "spread": -2,
+        "type": "dropShadow"
+      }
+    ]
+  },
+  "lg": {
+    "$type": "shadow",
+    "$value": [
+      {
+        "color": "#0000001a",
+        "offsetX": 0,
+        "offsetY": 10,
+        "blur": 15,
+        "spread": -3,
+        "type": "dropShadow"
+      },
+      {
+        "color": "#0000001a",
+        "offsetX": 0,
+        "offsetY": 4,
+        "blur": 6,
+        "spread": -4,
+        "type": "dropShadow"
+      }
+    ]
+  },
+  "xl": {
+    "$type": "shadow",
+    "$value": [
+      {
+        "color": "#0000001a",
+        "offsetX": 0,
+        "offsetY": 20,
+        "blur": 25,
+        "spread": -5,
+        "type": "dropShadow"
+      },
+      {
+        "color": "#0000001a",
+        "offsetX": 0,
+        "offsetY": 8,
+        "blur": 10,
+        "spread": -6,
+        "type": "dropShadow"
+      }
+    ]
+  },
+  "2xl": {
+    "$type": "shadow",
+    "$value": {
+      "color": "#00000040",
+      "offsetX": 0,
+      "offsetY": 25,
+      "blur": 50,
+      "spread": -12,
+      "type": "dropShadow"
+    }
+  },
+  "none": {
+    "$type": "shadow",
+    "$value": {
+      "color": "#00000000",
+      "offsetX": 0,
+      "offsetY": 0,
+      "blur": 0,
+      "spread": 0,
+      "type": "dropShadow"
+    }
+  }
+}

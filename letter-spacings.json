@@ -1,0 +1,8 @@
+{
+  "tighter": { "$type": "letterSpacing", "$value": -0.8, "$description": "-0.05em at 16px base" },
+  "tight": { "$type": "letterSpacing", "$value": -0.4, "$description": "-0.025em at 16px base" },
+  "normal": { "$type": "letterSpacing", "$value": 0, "$description": "0em" },
+  "wide": { "$type": "letterSpacing", "$value": 0.4, "$description": "0.025em at 16px base" },
+  "wider": { "$type": "letterSpacing", "$value": 0.8, "$description": "0.05em at 16px base" },
+  "widest": { "$type": "letterSpacing", "$value": 1.6, "$description": "0.1em at 16px base" }
+}

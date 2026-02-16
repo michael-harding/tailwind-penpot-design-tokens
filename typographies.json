@@ -1,0 +1,106 @@
+{
+  "xs": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.xs}",
+      "lineHeight": 16
+    },
+    "$description": "text-xs: 12px / 16px"
+  },
+  "sm": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.sm}",
+      "lineHeight": 20
+    },
+    "$description": "text-sm: 14px / 20px"
+  },
+  "base": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.base}",
+      "lineHeight": 24
+    },
+    "$description": "text-base: 16px / 24px"
+  },
+  "lg": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.lg}",
+      "lineHeight": 28
+    },
+    "$description": "text-lg: 18px / 28px"
+  },
+  "xl": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.xl}",
+      "lineHeight": 28
+    },
+    "$description": "text-xl: 20px / 28px"
+  },
+  "2xl": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.2xl}",
+      "lineHeight": 32
+    },
+    "$description": "text-2xl: 24px / 32px"
+  },
+  "3xl": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.3xl}",
+      "lineHeight": 36
+    },
+    "$description": "text-3xl: 30px / 36px"
+  },
+  "4xl": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.4xl}",
+      "lineHeight": 40
+    },
+    "$description": "text-4xl: 36px / 40px"
+  },
+  "5xl": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.5xl}",
+      "lineHeight": 48
+    },
+    "$description": "text-5xl: 48px / 1"
+  },
+  "6xl": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.6xl}",
+      "lineHeight": 60
+    },
+    "$description": "text-6xl: 60px / 1"
+  },
+  "7xl": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.7xl}",
+      "lineHeight": 72
+    },
+    "$description": "text-7xl: 72px / 1"
+  },
+  "8xl": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.8xl}",
+      "lineHeight": 96
+    },
+    "$description": "text-8xl: 96px / 1"
+  },
+  "9xl": {
+    "$type": "typography",
+    "$value": {
+      "fontSize": "{font-sizes.9xl}",
+      "lineHeight": 128
+    },
+    "$description": "text-9xl: 128px / 1"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "0": { "$type": "borderWidth", "$value": 0 },
+  "DEFAULT": { "$type": "borderWidth", "$value": 1 },
+  "2": { "$type": "borderWidth", "$value": 2 },
+  "4": { "$type": "borderWidth", "$value": 4 },
+  "8": { "$type": "borderWidth", "$value": 8 }
+}

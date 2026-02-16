@@ -1,0 +1,6 @@
+{
+  "uppercase": { "$type": "textCase", "$value": "uppercase" },
+  "lowercase": { "$type": "textCase", "$value": "lowercase" },
+  "capitalize": { "$type": "textCase", "$value": "capitalize" },
+  "normal-case": { "$type": "textCase", "$value": "none" }
+}
